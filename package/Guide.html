@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VoiceMidi: Guide</title>
+<style>:root{color-scheme:dark}body{margin:0;background:#141416;color:#f4efed;font:17px/1.55 Bahnschrift,"Segoe UI",sans-serif}main{max-width:760px;margin:auto;padding:48px 20px 72px}h1{font-size:34px;margin:0 0 8px}h2{font-size:21px;margin:42px 0 10px}p{margin:0 0 12px}ol{margin:0;padding-left:26px}li{margin:0 0 10px;padding-left:4px}li::marker{color:#ff2a24;font-weight:600}img{width:100%;margin:26px 0 0;display:block}b{color:#ff9d94}.quiet{color:#a9a4a8}</style></head><body><main>
+<h1>VoiceMidi</h1><p class="quiet">Hum into your microphone and drag the notes into your song.</p><img src="images/window.png" alt="VoiceMidi window with detected notes">
+<h2>Install or update</h2><ol>
+<li>Save your project and close FL Studio.</li>
+<li>Double-click <b>Setup.cmd</b> and answer the Windows question with <b>Yes</b>.</li>
+<li>Open FL Studio. Click <b>Options</b>, then <b>Manage plugins</b>, then <b>Find installed plugins</b>.</li></ol>
+<h2>Open</h2><ol>
+<li>Open the mixer with <b>F9</b> and click a free track, for example <b>Insert 1</b>.</li>
+<li>Choose your microphone in the input menu of this track, on the right. If the menu is empty, choose a device with <b>ASIO</b> in its name under <b>Options, Audio settings</b>.</li>
+<li>Right-click a free effect <b>Slot</b> and choose <b>VoiceMidi</b>. It is listed with the VST3 plugins.</li></ol>
+<h2>Record a melody</h2><ol>
+<li>Put on headphones to avoid feedback.</li>
+<li>Set the tempo of your song. Click <b>Record</b> and hum. The <b>Mic</b> meter has to move.</li>
+<li>Click <b>Stop</b>. The notes appear a moment later. The white line shows where your voice really was.</li>
+<li>Click <b>Listen</b> to check the result.</li>
+<li>Hold <b>Drag notes</b> with the mouse and drop the notes in the piano roll or on an instrument in the Channel Rack. If that doesn't work, use <b>Save MIDI</b> and drag the file in.</li></ol>
+<h2>Set the key</h2><img src="images/key.png" alt="VoiceMidi window with a key set" style="margin:0 0 16px"><ol>
+<li>Click the <b>Key</b> field at the bottom left and choose, for example, <b>F</b> in the <b>Major</b> row. Wrong notes move to the nearest note that fits.</li>
+<li>With <b>Custom</b>, click the allowed notes on the small keyboard or in the rows above. They light up.</li>
+<li>With <b>Off</b>, you get exactly what you hummed. You can switch at any time without recording again.</li></ol>
+<h2>Find the key</h2><ol>
+<li><b>From your melody:</b> after a recording, click <b>Find key</b> to see three suggestions. One click sets the key.</li>
+<li><b>From your song:</b> also load VoiceMidi on the master track. Click <b>Find key</b> there, then <b>Hear song</b>, and play your song for 30 seconds. The suggestion also appears in the window on your microphone track.</li></ol>
+<p>A major and a minor key can contain the same notes, for example C Major and A Minor. For the notes, it doesn't matter which one you choose.</p>
+<h2>Play an instrument live</h2><img src="images/live.png" alt="VoiceMidi window in live mode" style="margin:0 0 16px"><ol>
+<li>Load your instrument, for example Analog Lab.</li>
+<li>Click the <b>gear</b> at the top left of the instrument's window, open the settings and set the MIDI <b>Input port</b> to <b>1</b>.</li>
+<li>Do the same for VoiceMidi, but set the <b>Output port</b> to <b>1</b>.</li>
+<li>Click <b>Live</b>, then <b>Send test notes</b>. You should hear three notes from the instrument.</li>
+<li>Now hum. Your microphone is muted meanwhile, so you only hear the instrument. Wear headphones.</li>
+<li>After <b>Stop</b>, VoiceMidi works out the notes once more in detail. If you hummed for long, the last 2 minutes are kept.</li></ol>
+<h2>Get the notes right</h2><p>Hum one voice, without music from your speakers. Separate repeated notes a little: "da da da" works better than "mmm". A recording lasts up to 2 minutes.</p>
+<p>If your song plays while you record, the notes keep their position in the bar. If it is stopped, the first note starts on beat 1.</p>
+<h2>Remove</h2><p>Delete the folder "VoiceMidi.vst3" in <span class="quiet">C:\Program Files\Common Files\VST3</span>.</p>
+</main></body></html>

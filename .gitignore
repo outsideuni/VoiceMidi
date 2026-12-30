@@ -1,0 +1,8 @@
+/build/
+/dist/
+/tools/*
+!/tools/*.sh
+!/tools/zip/
+/tools/zip/*
+!/tools/zip/sources.txt
+/package/VoiceMidi.vst3/
